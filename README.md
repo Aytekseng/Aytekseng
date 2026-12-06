@@ -15,13 +15,23 @@
 
 <br>
 
-I develop backend applications with **C#/.NET** and **Java/Spring Boot**, and web interfaces with **React and TypeScript**. My projects range from maintenance and inventory management to asynchronous source code analysis.
+I develop backend applications with **C#/.NET** and **Java/Spring Boot**, and web interfaces with **React and TypeScript**. My projects range from IT service management and maintenance tracking to asynchronous source code analysis.
 
-I'm particularly interested in how **business logic, data, and access control** fit together in an application.
+I'm particularly interested in how **business logic, data, and access control** fit together in an application, and in the parts that keep it reliable: event-driven flows, tests, and observability.
 
 ## Featured Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🎫 <a href="https://github.com/Aytekseng/TicketFlow">TicketFlow</a></h3>
+      <p><strong>IT service management (ITSM) platform.</strong></p>
+      <p>Customers open support tickets, agents claim them from a shared pool, and managers track SLA compliance and team workload. A Drools rule engine sets SLA targets and a scheduled job alerts on breaches. Ticket changes are published to Kafka after the transaction commits, OpenSearch provides Turkish full-text search with a database fallback, and OpenTelemetry traces every request.</p>
+      <p>I built it end to end, from the domain model and security rules to the React interface, tests, and CI.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>Keycloak</code> <code>Drools</code> <code>Kafka</code> <code>OpenSearch</code> <code>OpenTelemetry</code> <code>React</code> <code>TypeScript</code> <code>Testcontainers</code></p>
+      <p><a href="https://github.com/Aytekseng/TicketFlow">Explore TicketFlow →</a></p>
+    </td>
+  </tr>
   <tr>
     <td colspan="2" valign="top">
       <h3>🛡️ <a href="https://github.com/Aytekseng/CodeMind-AI">CodeMind-AI</a></h3>
@@ -42,12 +52,12 @@ I'm particularly interested in how **business logic, data, and access control** 
       <p><a href="https://github.com/Aytekseng/Tracing-System">Explore Tracing System →</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/Aytekseng/AlicisinaWebProject">Alıcısına</a></h3>
-      <p><strong>A second-hand vehicle marketplace.</strong></p>
-      <p>A team project where users can create, browse, and manage vehicle listings through an ASP.NET Core MVC application.</p>
-      <p>I was responsible for most of the backend development within the team.</p>
-      <p><code>C#</code> <code>ASP.NET Core MVC</code> <code>EF Core</code> <code>Identity</code> <code>Bootstrap</code></p>
-      <p><a href="https://github.com/Aytekseng/AlicisinaWebProject">Explore Alıcısına →</a></p>
+      <h3>📅 <a href="https://github.com/Aytekseng/event-management-system">Event Management System</a></h3>
+      <p><strong>Event planning and registration.</strong></p>
+      <p>Admins manage events and users register or unregister. The .NET backend is split into Domain, Application, Infrastructure, and API layers, with commands and queries handled through MediatR.</p>
+      <p>I designed and built the backend and the React interface.</p>
+      <p><code>C#</code> <code>.NET</code> <code>Clean Architecture</code> <code>CQRS</code> <code>MediatR</code> <code>EF Core</code> <code>PostgreSQL</code> <code>React</code></p>
+      <p><a href="https://github.com/Aytekseng/event-management-system">Explore Event Management System →</a></p>
     </td>
   </tr>
 </table>
@@ -55,10 +65,10 @@ I'm particularly interested in how **business logic, data, and access control** 
 ## Technologies I Work With
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,ts,js,react,nextjs,postgres,docker,git&perline=11" alt="C#, .NET, Java, Spring, TypeScript, JavaScript, React, Next.js, PostgreSQL, Docker, and Git" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,ts,js,react,nextjs,postgres,kafka,docker,linux,git&perline=13" alt="C#, .NET, Java, Spring, TypeScript, JavaScript, React, Next.js, PostgreSQL, Kafka, Docker, Linux, and Git" />
 </p>
 
-**Also used in my projects:** Entity Framework Core · Spring Data JPA · ASP.NET Core Identity · Spring Security · Keycloak · Python · Kafka · MinIO
+**Also used in my projects:** Entity Framework Core · Spring Data JPA · Flyway · MapStruct · ASP.NET Core Identity · Spring Security · Keycloak · Drools · OpenSearch · OpenTelemetry · SignalR · MinIO · Python · JUnit 5 · Testcontainers · GitHub Actions
 
 <details>
 <summary><strong>More Projects &amp; Experience</strong></summary>
@@ -68,7 +78,7 @@ I'm particularly interested in how **business logic, data, and access control** 
 | Project | Focus |
 | :--- | :--- |
 | [MES Factory Simulator](https://github.com/Aytekseng/MES-System-Simulator) | An internship project focused on simulator behavior, machine states, intermediate inventory, and production indicators. |
-| [Event Management System](https://github.com/Aytekseng/event-management-system) | Exploring Clean Architecture, CQRS, and MediatR with a React interface. |
+| [Alıcısına](https://github.com/Aytekseng/AlicisinaWebProject) | A team-built second-hand vehicle marketplace on ASP.NET Core MVC, where I was responsible for most of the backend. |
 | [Computer Lab Reservation System](https://github.com/Aytekseng/dimproject3) | Practicing Spring Boot, reservation workflows, data relationships, and user roles. |
 
 </details>
